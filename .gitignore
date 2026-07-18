@@ -1,0 +1,15 @@
+# Ignore large binary files
+*.pptx
+*.pdf
+*.zip
+
+# Ignore extracted source directories (if any)
+[서큘러스] 스마트 팩토리 소스코드/
+파이브레인 활용 가이드 (소스코드)/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local backup / temporary scripts
+analyze_pptx.py

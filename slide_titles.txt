@@ -1,0 +1,175 @@
+Total slides: 174
+Slide   1: 스마트 팩토리로 시작하는모두의 창업
+Slide   2: 학습목표
+Slide   3: 오늘 우리는..
+Slide   4: 산업 현장, 무슨 일이 일어나고 있을까?
+Slide   5: 다크 팩토리(Dark Factory)
+Slide   6: 스마트 팩토리와 다크 팩토리 차이
+Slide   7: 엣지 AI(Edge AI)
+Slide   8: 사례 분석 활동
+Slide   9: 사례 1 삼성·SK 반도체 불량 감지
+Slide  10: 사례 2 쿠팡의 물류·이송 시스템
+Slide  11: 사례 3 현대중공업 용접 로봇팔
+Slide  12: 분석 포인트
+Slide  13: 우리가 해결할 문제를 찾아라
+Slide  14: 팀 빌딩
+Slide  15: 우리팀 로고 만들기
+Slide  16: 로고 프롬프트 카드
+Slide  17: 팀 발표하기
+Slide  18: 팀 빌딩 : 끈과 고무줄로 컵 쌓기
+Slide  19: 산업 문제 탐색
+Slide  20: 현장 문제 탐색
+Slide  21: 팀 토론
+Slide  22: 공감 맵(Empathy Map) 작성
+Slide  23: 공간 맵 작성 시 주의사항
+Slide  24: 공감 맵(Empathy Map) 
+Slide  25: 공감 맵(Empathy Map) 
+Slide  26: 우리가 해결할 문제는 무엇인가?
+Slide  27: 문제 정의
+Slide  28: 문제 정의
+Slide  29: 우리 팀의 해커톤 미션을 선언하라
+Slide  30: 아이디어 도출
+Slide  31: 아이디어 도출
+Slide  32: 가장 좋은 아이디어 선택
+Slide  33: 발표
+Slide  34: 학습 목표
+Slide  35: 오늘 우리는..
+Slide  36: 개발 환경 이해파이브레인 IDE
+Slide  37: 파인브레인 IDE 
+Slide  38: 파이브레인 와이파이 연결
+Slide  39: 파인브레인 IDE 접속
+Slide  40: 파인브레인 IDE 화면 구성
+Slide  41: 파이브레인 IDE
+Slide  42: 파이브레인 IDE
+Slide  43: 오픈파이보(OPENPIBO) 패키지 활용
+Slide  44: 오픈파이보(OPENPIBO) 패키지 활용
+Slide  45: 오픈파이보(OPENPIBO) 패키지 활용
+Slide  46: 오픈파이보(OPENPIBO) 패키지 활용
+Slide  47: 오픈파이보(OPENPIBO) 패키지 활용
+Slide  48: Openpibo 라이브러리 기본 구조
+Slide  49: 오픈파이보 패키지 활용
+Slide  50: Python 문법파이브레인 제어
+Slide  51: 변수와 자료형
+Slide  52: 입력과 출력
+Slide  53: 입력과 출력
+Slide  54: 입력과 출력
+Slide  55: 입력과 출력
+Slide  56: 조건문
+Slide  57: 조건문
+Slide  58: 반복문
+Slide  59: 반복문
+Slide  60: 함수
+Slide  61: 함수
+Slide  62: 미션
+Slide  63: 바이브 코딩
+Slide  64: 바이브 코딩 (Vibe  Coding)
+Slide  65: 바이브 코딩 (Vibe  Coding)
+Slide  66: 프롬프트 작성 방법1 – 직접 설명
+Slide  67: 프롬프트 작성 방법1 – 직접 설명
+Slide  68: 프롬프트 작성 방법1 – 직접 설명
+Slide  69: 프롬프트 작성 방법2 – URL 복사 붙여넣기
+Slide  70: 오류가 발생하는 경우
+Slide  71: 오류 발생시 확인해야 할 사항
+Slide  72: 프롬프트 비교
+Slide  73: 프롬프트로 코드 구조 파악하기
+Slide  74: 오픈파이보 모듈 탐색
+Slide  75: 오픈파이보 모듈 탐색
+Slide  76: 오픈파이보 모듈 탐색
+Slide  77: 시스템의 기본 : IPO
+Slide  78: 시스템 구성 및 흐름 설계
+Slide  79: 시스템 구성 및 흐름 설계
+Slide  80: 파이브레인 코딩 시 주의사항
+Slide  81: 팀 아이디어 구조 설계 및 바이브 코딩
+Slide  82: 학습목표
+Slide  83: 오늘 우리는..
+Slide  84: Tensorflow MobilNet이미지 분류
+Slide  85: Mobilenet이란
+Slide  86: 컴퓨터 비전 AI 기술
+Slide  87: 컴퓨터 비전 AI 기술
+Slide  88: 이미지 분류
+Slide  89: 이미지 분류 흐름
+Slide  90: 데이터 라벨링
+Slide  91: 데이터 라벨링
+Slide  92: 데이터 수집 계획 작성하기
+Slide  93: 이미지 분류 학습 순서
+Slide  94: 이미지 분류  모델 만들기
+Slide  95: 클래스 설정
+Slide  96: 데이터 수집
+Slide  97: 데이터 수집
+Slide  98: 모델 학습
+Slide  99: 추론 테스트
+Slide 100: 실습 : 불량품 검사
+Slide 101: 실습 : 불량품 검사
+Slide 102: 미션
+Slide 103: YOLO 기반 사물 인식 및 Marker 인식
+Slide 104: 분류 vs 탐지
+Slide 105: 실시간 사물 탐지, YOLO
+Slide 106: 사물 인식 YOLO
+Slide 107: Mission : 사물 인식
+Slide 108: 마커 인식이란?
+Slide 109: 마커 인식
+Slide 110: Mission : 마커 인식
+Slide 111: Mission : 마커 인식
+Slide 112: 인식 결과 조건 로직과 연결
+Slide 113: Mission : 판단 흐름 만들기
+Slide 114: 우리 팀의 트리거·판단 흐름
+Slide 115: 학습목표
+Slide 116: 오늘 우리는..
+Slide 117: 로봇 팔 제어 및 동작 설계
+Slide 118: 로봇팔 4축 구조
+Slide 119: 로봇팔 4축 구조
+Slide 120: 기본 각도(90,90,90,90)
+Slide 121: 기본 각도(90,90,90,90)
+Slide 122: 아두이노 Nano 배선 구성
+Slide 123: 안전상 주의 사항 1
+Slide 124: 안전상 주의 사항 2
+Slide 125: 실습 : 4축 로봇팔과 파이브레인 연결
+Slide 126: 실습 : 4축 로봇팔과 파이브레인 연결
+Slide 127: 실습 : 4축 로봇팔과 파이브레인 연결
+Slide 128: 실습 : 4축 로봇팔과 파이브레인 연결
+Slide 129: 명령어와 방향
+Slide 130: openpibo = 파이브레인 라이브러리
+Slide 131: 로봇팔 통신
+Slide 132: 활동1 : 직접 명령 보내기
+Slide 133: 로봇팔 수동 제어 프롬프트 작성 방법
+Slide 134: 로봇팔 수동 제어 프롬프트 작성 방법
+Slide 135: Mission : 각 축 하나씩 움직여보기
+Slide 136: Mission : 각 축 하나씩 움직여보기
+Slide 137: 활동2 : 포즈 만들기
+Slide 138: 포즈란?
+Slide 139: 집기에 필요한 핵심 포즈 4가지
+Slide 140: Mission - 포즈 함수 만들기
+Slide 141: 자동화 로직 설계 및 MVP 구체화
+Slide 142: 활동3 : 집기 시퀀스 완성
+Slide 143: 시퀀스란?
+Slide 144: 로봇 팔 시뮬레이터
+Slide 145: 로봇 팔 시뮬레이터
+Slide 146: 로봇 팔 시뮬레이터
+Slide 147: 로봇 팔 시뮬레이터
+Slide 148: 로봇 팔 시뮬레이터
+Slide 149: 우리 팀의 집기 시퀀스
+Slide 150: Mission : 우리 팀 집기 시퀀스 만들기
+Slide 151: 위치가 매번 바뀐다면? : 좌표 → 각도 자동(IK)
+Slide 152: 활동4 : MVP 구체화
+Slide 153: MVP란?
+Slide 154: 파이브레인 기능(사용자와 소통)
+Slide 155: 우리 제품의 전체 동작 흐름도
+Slide 156: MVP 설계도 그리기
+Slide 157: 학습목표
+Slide 158: 오늘 우리는..
+Slide 159: 시제품 제작 및 개선
+Slide 160: 시제품 제작 방향
+Slide 161: 시제품 제작 핵심 원칙
+Slide 162: 디버깅 체크리스트
+Slide 163: 1차 시제품 제작 결과 정리
+Slide 164: 통합 구현 및 안정화
+Slide 165: 바이브 코딩으로 기능 개선하기
+Slide 166: 개선 프롬프트 예시
+Slide 167: 1차 시제품 완성
+Slide 168: 학습 목표
+Slide 169: 오늘 우리는..
+Slide 170: 해커톤 아이디어 발표
+Slide 171: 시제품 성능 점검 및 보완
+Slide 172: 발표 자료 구성
+Slide 173: 발표 및 시연
+Slide 174: 
